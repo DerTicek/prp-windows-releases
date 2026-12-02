@@ -14,6 +14,12 @@ installed only after their signature checks out.
 Windows SmartScreen may warn about the download because it is not code-signed: choose **More info** and
 **Run anyway**.
 
+## Activation
+
+PRP Windows needs a licence key for each PC. At the first start it shows this PC's device ID: press **Copy** and send
+it to the person who gave you PRP Windows. Paste the key you get back and press **Activate**. The key never expires
+and updates keep it.
+
 ## Source
 
 Each release carries `PRPWindows-<version>-source.zip`, the source of that build. PRP Windows is a Windows port of
